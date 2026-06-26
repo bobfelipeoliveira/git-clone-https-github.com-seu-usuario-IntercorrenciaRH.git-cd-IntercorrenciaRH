@@ -1,0 +1,12 @@
+streamlit>=1.35.0
+pandas>=2.0.0
+openpyxl>=3.1.0
+plotly>=5.18.0
+anthropic>=0.25.0
+python-dateutil>=2.8.2
+Pillow>=10.0.0
+reportlab>=4.0.0
+xlsxwriter>=3.1.0
+streamlit-option-menu>=0.3.12
+streamlit-aggrid>=0.3.4
+extra-streamlit-components>=0.1.60
